@@ -88,27 +88,18 @@
       font-weight: 600;
       font-size: 0.9rem;
       transition: 0.15s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
-
+    .btn-sm { padding: 6px 10px; font-size: 0.82rem; }
+    .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-hover); }
-
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--text);
-      border-color: var(--border);
-    }
-
+    .btn-secondary { background: var(--surface); color: var(--text); border-color: var(--border); }
     .btn-secondary:hover { background: var(--surface-alt); }
-
-    .btn-accent {
-      background: var(--accent);
-      color: #fff;
-    }
+    .btn-accent { background: var(--accent); color: #fff; }
 
     .container {
       max-width: 1180px;
@@ -116,7 +107,6 @@
       padding: 24px 20px 64px;
     }
 
-    /* Company-First Hero */
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -177,18 +167,9 @@
       margin-bottom: 4px;
     }
 
-    .step-card h3 {
-      margin: 0 0 6px;
-      font-size: 1rem;
-    }
+    .step-card h3 { margin: 0 0 6px; font-size: 1rem; }
+    .step-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
 
-    .step-card p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    /* IP Abstraction Box: Hinge vs Folding Chair */
     .ip-box {
       background: var(--surface-alt);
       border: 1px solid var(--border);
@@ -196,21 +177,9 @@
       padding: 16px;
     }
 
-    .ip-box h2 {
-      margin: 0 0 6px;
-      font-size: 1rem;
-    }
-
-    .ip-box p {
-      margin: 0 0 12px;
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    .contrast {
-      display: grid;
-      gap: 10px;
-    }
+    .ip-box h2 { margin: 0 0 6px; font-size: 1rem; }
+    .ip-box p { margin: 0 0 12px; font-size: 0.86rem; color: var(--muted); }
+    .contrast { display: grid; gap: 10px; }
 
     .contrast-bad, .contrast-good {
       border-radius: 8px;
@@ -218,17 +187,9 @@
       font-size: 0.85rem;
     }
 
-    .contrast-bad {
-      background: var(--danger-bg);
-      border: 1px solid var(--danger-border);
-    }
+    .contrast-bad { background: var(--danger-bg); border: 1px solid var(--danger-border); }
+    .contrast-good { background: var(--safe-bg); border: 1px solid var(--safe-border); }
 
-    .contrast-good {
-      background: var(--safe-bg);
-      border: 1px solid var(--safe-border);
-    }
-
-    /* Fixed Booking.com-style Filter & Listing Layout */
     .catalog-shell {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -248,16 +209,8 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .catalog-header h2 {
-      margin: 0;
-      font-size: 1.2rem;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+    .catalog-header h2 { margin: 0; font-size: 1.2rem; }
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; }
 
     select, input, textarea {
       font: inherit;
@@ -269,12 +222,9 @@
       width: 100%;
     }
 
-    .filters select {
-      width: auto;
-      min-width: 165px;
-    }
+    .filters select { width: auto; min-width: 165px; }
 
-    /* Fixed 2-column listing layout on desktop for structured comparison */
+    /* Fixed structured grid for scalable catalog comparison */
     .listings-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -296,12 +246,7 @@
       gap: 14px;
     }
 
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 8px;
-    }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 
     .tag {
       font-size: 0.75rem;
@@ -313,22 +258,12 @@
       border: 1px solid var(--border);
     }
 
-    .tag-prize {
-      background: #ecfdf5;
-      border-color: #a7f3d0;
-      color: #065f46;
-    }
+    .tag-prize { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+    .tag-timer { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+    .tag-verified { background: #f0fdf4; border-color: #86efac; color: #166534; }
 
-    .listing-title {
-      margin: 0 0 6px;
-      font-size: 1.1rem;
-    }
-
-    .listing-desc {
-      margin: 0 0 10px;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
+    .listing-title { margin: 0 0 6px; font-size: 1.1rem; }
+    .listing-desc { margin: 0 0 10px; font-size: 0.92rem; color: var(--muted); }
 
     .framing-note {
       font-size: 0.82rem;
@@ -351,7 +286,8 @@
       color: var(--muted);
     }
 
-    /* Modals */
+    .card-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -368,7 +304,7 @@
     .modal {
       background: #fff;
       border-radius: var(--radius);
-      max-width: 540px;
+      max-width: 620px;
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
@@ -377,17 +313,12 @@
     }
 
     .modal h3 { margin: 0 0 12px; }
-
     .field { margin-bottom: 12px; }
-    .field label {
-      display: block;
-      font-size: 0.84rem;
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
+    .field label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 4px; }
 
     .modal-actions {
       display: flex;
+      flex-wrap: wrap;
       justify-content: flex-end;
       gap: 10px;
       margin-top: 16px;
@@ -402,23 +333,41 @@
       font-size: 0.88rem;
       display: none;
     }
+
+    .sub-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: var(--surface-alt);
+    }
+
+    .voucher-box {
+      border: 2px dashed var(--accent);
+      background: #f0fdfa;
+      border-radius: 10px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+
+    @media print {
+      header, .hero, .catalog-shell, .status-banner, .no-print { display: none !important; }
+      .modal-backdrop { position: static; background: none; padding: 0; display: block !important; }
+      .modal { box-shadow: none; max-width: 100%; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="nav-inner">
       <a class="brand" href="#">FirstBug <span>Reverse-Auction Case Studies</span></a>
-      <div class="nav-actions" id="navActions">
-        <button class="btn-secondary" id="openAuthBtn">Company / Solver Sign In</button>
-        <button class="btn-primary" id="openPostBtn">+ Post a Challenge</button>
-      </div>
+      <div class="nav-actions" id="navActions"></div>
     </div>
   </header>
 
   <main class="container">
     <div class="status-banner" id="statusBanner"></div>
 
-    <!-- Company-First Landing Section -->
     <section class="hero">
       <div class="hero-top">
         <div>
@@ -450,26 +399,30 @@
         <div class="step-card">
           <div class="step-num">Step 1 • Company Onboarding</div>
           <h3>Verify &amp; Abstract</h3>
-          <p>Create a company representative profile, review your problem framing so core IP stays protected, and set your NDA jurisdiction.</p>
+          <p>Submit company details for KYB verification, isolate a safe sub-problem, and set your NDA jurisdiction.</p>
         </div>
         <div class="step-card">
           <div class="step-num">Step 2 • Fixed Catalog Window</div>
           <h3>Publish &amp; Set Prize</h3>
-          <p>Post a non-monetary prize and deadline into FirstBug's fixed catalog layout—built to stay structured from your first few listings to thousands.</p>
+          <p>Set a non-monetary prize, squad/solo rules, and countdown deadline inside a structured catalog layout.</p>
         </div>
         <div class="step-card">
           <div class="step-num">Step 3 • Review &amp; Award</div>
-          <h3>Evaluate &amp; Pick Winner</h3>
-          <p>Solvers accept terms and submit case-study solutions before the timer closes; you review entries and select the winning solution.</p>
+          <h3>Pick Winner &amp; Voucher</h3>
+          <p>Review submissions, select the winning case study, and generate a non-monetary prize voucher code.</p>
         </div>
       </div>
     </section>
 
-    <!-- Fixed Booking.com-Style Listing Catalog -->
     <section class="catalog-shell" id="catalog">
       <div class="catalog-header">
-        <h2>Active Challenge Catalog</h2>
+        <h2>Challenge Catalog</h2>
         <div class="filters">
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="open">Open Challenges</option>
+            <option value="awarded">Awarded Challenges</option>
+            <option value="ALL">All Visible</option>
+          </select>
           <select id="categoryFilter" aria-label="Filter by category">
             <option value="ALL">All Categories</option>
             <option value="Hardware & Mechanics">Hardware &amp; Mechanics</option>
@@ -488,7 +441,7 @@
 
       <div class="listings-grid" id="listingsGrid">
         <div class="listing-card">
-          <p class="listing-desc">Loading active challenges...</p>
+          <p class="listing-desc">Loading challenges...</p>
         </div>
       </div>
     </section>
@@ -533,6 +486,54 @@
     </div>
   </div>
 
+  <!-- Company KYB & Private Vault Modal -->
+  <div class="modal-backdrop" id="accountModal">
+    <div class="modal">
+      <h3>Company KYB &amp; Private Vault</h3>
+      <div id="kybBadgeArea" style="margin-bottom:12px;"></div>
+      <form id="kybForm">
+        <div class="field">
+          <label for="kybCompanyName">Company Legal / Operating Name</label>
+          <input type="text" id="kybCompanyName" placeholder="e.g., Ravenswood Precision Co." />
+        </div>
+        <div class="field">
+          <label for="kybWebsite">Company Website</label>
+          <input type="url" id="kybWebsite" placeholder="https://example.com" />
+        </div>
+        <div class="field">
+          <label for="kybRegId">Business Registration / EIN Reference</label>
+          <input type="text" id="kybRegId" placeholder="e.g., IL-LLC-123456 or EIN prefix" />
+        </div>
+        <div class="field">
+          <label for="kybNotes">Verification Notes</label>
+          <input type="text" id="kybNotes" placeholder="Role at company, domain verification note..." />
+        </div>
+        <button type="submit" class="btn-primary btn-sm">Submit KYB Verification Info</button>
+      </form>
+
+      <hr style="margin:18px 0; border:none; border-top:1px solid var(--border);" />
+
+      <h4>Isolated Private Credential / Identity Vault</h4>
+      <p class="listing-desc">Stored in a separate table restricted strictly to your signed-in account.</p>
+      <form id="vaultForm">
+        <div class="field">
+          <label for="vaultLabel">Vault Entry Label</label>
+          <input type="text" id="vaultLabel" required placeholder="e.g., Legal Counsel Contact or Backup Key Note" />
+        </div>
+        <div class="field">
+          <label for="vaultSecret">Protected Note / Reference</label>
+          <input type="text" id="vaultSecret" required placeholder="Enter private note or reference" />
+        </div>
+        <button type="submit" class="btn-accent btn-sm">Save to Private Vault</button>
+      </form>
+      <div id="vaultItemsList" style="margin-top:12px;"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="closeAccountBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Post Challenge Modal -->
   <div class="modal-backdrop" id="postModal">
     <div class="modal">
@@ -572,12 +573,22 @@
           </select>
         </div>
         <div class="field">
+          <label for="maxSquadSize">Max Squad / Team Size (if team enabled)</label>
+          <input type="number" id="maxSquadSize" min="1" max="10" value="4" required />
+        </div>
+        <div class="field">
           <label for="ndaJurisdiction">NDA Jurisdiction</label>
           <input type="text" id="ndaJurisdiction" value="Illinois, USA" required />
         </div>
         <div class="field">
           <label for="deadlineDays">Window (Days from Today)</label>
           <input type="number" id="deadlineDays" min="1" max="90" value="14" required />
+        </div>
+        <div class="field">
+          <label style="display:flex; align-items:center; gap:8px; font-weight:500;">
+            <input type="checkbox" id="aiFramingUsed" style="width:auto;" />
+            <span>Problem was structured using sub-problem / AI-assisted abstraction</span>
+          </label>
         </div>
         <div class="modal-actions">
           <button type="button" class="btn-secondary" id="closePostBtn">Cancel</button>
@@ -594,6 +605,10 @@
       <p id="submitModalMeta" class="listing-desc"></p>
       <form id="submitSolutionForm">
         <input type="hidden" id="targetChallengeId" />
+        <div class="field">
+          <label for="squadName">Solo or Squad / Team Name</label>
+          <input type="text" id="squadName" placeholder="e.g., Solo Entry or Squad Northside" />
+        </div>
         <div class="field">
           <label for="solutionSummary">Your Proposed Solution / Case Study Approach</label>
           <textarea id="solutionSummary" rows="5" required placeholder="Outline your methodology, trade-offs, and key findings..."></textarea>
@@ -616,19 +631,33 @@
     </div>
   </div>
 
+  <!-- Review Submissions & Award Prize Voucher Modal -->
+  <div class="modal-backdrop" id="reviewModal">
+    <div class="modal">
+      <h3 id="reviewModalTitle">Submissions &amp; Prize Award</h3>
+      <div id="reviewModalBody"></div>
+      <div class="modal-actions no-print">
+        <button type="button" class="btn-secondary" onclick="window.print()">Print Voucher / Summary</button>
+        <button type="button" class="btn-secondary" id="closeReviewBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
   <script>
-    // Replace these two placeholders with your Supabase Project URL and Publishable/anon key
     const SUPABASE_URL = 'https://riqgsrkaslhvkohvukvc.supabase.co/rest/v1/';
     const SUPABASE_ANON_KEY = 'sb_publishable_EexmSccz5hJF4w8bBn0HTA__-o61V45';
 
     const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
     let currentUser = null;
+    let currentProfile = null;
     let isSignupMode = false;
     let allChallenges = [];
+    let creatorMap = {};
 
     const statusBanner = document.getElementById('statusBanner');
     const listingsGrid = document.getElementById('listingsGrid');
+    const statusFilter = document.getElementById('statusFilter');
     const categoryFilter = document.getElementById('categoryFilter');
     const teamFilter = document.getElementById('teamFilter');
 
@@ -648,22 +677,52 @@
         .replace(/"/g, '&quot;');
     }
 
+    function formatCountdown(deadlineIso) {
+      if (!deadlineIso) return 'No deadline';
+      const diffMs = new Date(deadlineIso).getTime() - Date.now();
+      if (diffMs <= 0) return 'Window closed';
+      const totalMins = Math.floor(diffMs / 60000);
+      const days = Math.floor(totalMins / 1440);
+      const hours = Math.floor((totalMins % 1440) / 60);
+      const mins = totalMins % 60;
+      return `${days}d ${hours}h ${mins}m left`;
+    }
+
+    async function loadCurrentProfile() {
+      currentProfile = null;
+      if (!currentUser) return;
+      const { data } = await supabaseClient
+        .from('profiles')
+        .select('*')
+        .eq('id', currentUser.id)
+        .single();
+      currentProfile = data || null;
+    }
+
     async function refreshAuthUI() {
       const { data } = await supabaseClient.auth.getUser();
       currentUser = data?.user || null;
-      const navActions = document.getElementById('navActions');
+      await loadCurrentProfile();
 
+      const navActions = document.getElementById('navActions');
       if (currentUser) {
+        const verifiedBadge = currentProfile?.verification_status === 'verified'
+          ? '<span class="tag tag-verified">KYB Verified</span>'
+          : '<span class="tag">KYB: ' + escapeHtml(currentProfile?.verification_status || 'unverified') + '</span>';
+
         navActions.innerHTML = `
-          <span class="tag">${escapeHtml(currentUser.email)}</span>
+          ${verifiedBadge}
+          <button class="btn-secondary" id="openAccountBtn">KYB &amp; Vault</button>
           <button class="btn-primary" id="openPostBtn">+ Post a Challenge</button>
           <button class="btn-secondary" id="signOutBtn">Sign Out</button>
         `;
+        document.getElementById('openAccountBtn').addEventListener('click', openAccountModal);
         document.getElementById('openPostBtn').addEventListener('click', openPostModal);
         document.getElementById('signOutBtn').addEventListener('click', async () => {
           await supabaseClient.auth.signOut();
           showStatus('Signed out.');
           await refreshAuthUI();
+          await loadChallenges();
         });
       } else {
         navActions.innerHTML = `
@@ -693,6 +752,49 @@
       document.getElementById('postModal').classList.add('open');
     }
 
+    async function openAccountModal() {
+      if (!currentUser) return openAuthModal(false);
+      document.getElementById('kybBadgeArea').innerHTML = `
+        <span class="tag">Account: ${escapeHtml(currentUser.email)}</span>
+        <span class="tag ${currentProfile?.verification_status === 'verified' ? 'tag-verified' : ''}">
+          Status: ${escapeHtml(currentProfile?.verification_status || 'unverified')}
+        </span>
+      `;
+      document.getElementById('kybCompanyName').value = currentProfile?.company_name || '';
+      document.getElementById('kybWebsite').value = currentProfile?.company_website || '';
+      document.getElementById('kybRegId').value = currentProfile?.business_reg_id || '';
+      document.getElementById('kybNotes').value = currentProfile?.kyb_notes || '';
+      await loadVaultItems();
+      document.getElementById('accountModal').classList.add('open');
+    }
+
+    async function loadVaultItems() {
+      const listEl = document.getElementById('vaultItemsList');
+      if (!currentUser) return;
+      const { data, error } = await supabaseClient
+        .from('credential_vault')
+        .select('*')
+        .eq('user_id', currentUser.id)
+        .order('created_at', { ascending: false });
+
+      if (error) {
+        listEl.innerHTML = `<p class="listing-desc">Vault unavailable until upgrade SQL is run: ${escapeHtml(error.message)}</p>`;
+        return;
+      }
+
+      if (!data || !data.length) {
+        listEl.innerHTML = `<p class="listing-desc">No private vault entries saved yet.</p>`;
+        return;
+      }
+
+      listEl.innerHTML = data.map(item => `
+        <div class="sub-item">
+          <strong>${escapeHtml(item.vault_label)}</strong><br />
+          <span>${escapeHtml(item.secret_reference)}</span>
+        </div>
+      `).join('');
+    }
+
     window.openSubmitModal = function(challengeId) {
       const ch = allChallenges.find(item => item.id === challengeId);
       if (!ch) return;
@@ -708,29 +810,123 @@
       document.getElementById('submitModal').classList.add('open');
     };
 
+    window.openReviewModal = async function(challengeId) {
+      if (!currentUser) return openAuthModal(false);
+      const ch = allChallenges.find(item => item.id === challengeId);
+      if (!ch) return;
+
+      const isOwner = ch.created_by === currentUser.id;
+      document.getElementById('reviewModalTitle').textContent = `${ch.title} — Submissions & Voucher`;
+
+      const { data: subs, error } = await supabaseClient
+        .from('submissions')
+        .select('*')
+        .eq('challenge_id', ch.id)
+        .order('created_at', { ascending: false });
+
+      let html = `<p class="listing-desc"><strong>Prize:</strong> ${escapeHtml(ch.prize_description)} • <strong>Status:</strong> ${escapeHtml(ch.status)}</p>`;
+
+      if (ch.prize_voucher_code) {
+        html += `
+          <div class="voucher-box">
+            <strong>Non-Monetary Prize Voucher Issued</strong><br />
+            Voucher Code: <code>${escapeHtml(ch.prize_voucher_code)}</code><br />
+            Reward: ${escapeHtml(ch.prize_description)}<br />
+            Challenge: ${escapeHtml(ch.title)}
+          </div>
+        `;
+      }
+
+      if (error) {
+        html += `<p class="listing-desc">Could not load submissions: ${escapeHtml(error.message)}</p>`;
+      } else if (!subs || !subs.length) {
+        html += `<p class="listing-desc">No submissions recorded yet for this challenge.</p>`;
+      } else {
+        html += subs.map(s => `
+          <div class="sub-item">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <strong>${escapeHtml(s.squad_name || 'Solo Entry')}</strong>
+              ${s.is_winner ? '<span class="tag tag-prize">Winner</span>' : ''}
+            </div>
+            <p style="margin:6px 0;">${escapeHtml(s.solution_summary)}</p>
+            ${s.attachment_url ? `<div style="font-size:0.84rem;">Link: <a href="${escapeHtml(s.attachment_url)}" target="_blank" rel="noopener">${escapeHtml(s.attachment_url)}</a></div>` : ''}
+            ${isOwner && ch.status !== 'awarded' ? `
+              <div style="margin-top:8px;">
+                <button class="btn-accent btn-sm" onclick="awardWinner('${ch.id}', '${s.id}')">Select as Winner &amp; Issue Voucher</button>
+              </div>
+            ` : ''}
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('reviewModalBody').innerHTML = html;
+      document.getElementById('reviewModal').classList.add('open');
+    };
+
+    window.awardWinner = async function(challengeId, submissionId) {
+      if (!currentUser) return;
+      const voucherCode = 'FBV-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+
+      const { error: subErr } = await supabaseClient
+        .from('submissions')
+        .update({ is_winner: true })
+        .eq('id', submissionId)
+        .eq('challenge_id', challengeId);
+
+      if (subErr) return showStatus(`Could not mark winner: ${subErr.message}`, true);
+
+      const { error: chErr } = await supabaseClient
+        .from('challenges')
+        .update({
+          status: 'awarded',
+          winner_submission_id: submissionId,
+          prize_voucher_code: voucherCode,
+          awarded_at: new Date().toISOString()
+        })
+        .eq('id', challengeId)
+        .eq('created_by', currentUser.id);
+
+      if (chErr) return showStatus(`Could not issue voucher: ${chErr.message}`, true);
+
+      showStatus(`Winner selected! Prize voucher code ${voucherCode} generated.`);
+      await loadChallenges();
+      await openReviewModal(challengeId);
+    };
+
     function renderChallenges() {
+      const selectedStatus = statusFilter.value;
       const selectedCat = categoryFilter.value;
       const selectedTeam = teamFilter.value;
 
       const filtered = allChallenges.filter(c => {
+        const matchStatus = selectedStatus === 'ALL' || c.status === selectedStatus;
         const matchCat = selectedCat === 'ALL' || c.category === selectedCat;
         const matchTeam = selectedTeam === 'ALL' || c.team_mode === selectedTeam;
-        return matchCat && matchTeam;
+        return matchStatus && matchCat && matchTeam;
       });
 
       if (!filtered.length) {
         listingsGrid.innerHTML = `
           <div class="listing-card">
             <h3 class="listing-title">No matching challenges in this view</h3>
-            <p class="listing-desc">Try resetting your filters or publish the next challenge to keep the catalog active.</p>
+            <p class="listing-desc">Try adjusting your filters or publish a new challenge to populate the catalog.</p>
           </div>
         `;
         return;
       }
 
       listingsGrid.innerHTML = filtered.map(c => {
-        const deadlineText = c.deadline_at ? new Date(c.deadline_at).toLocaleDateString() : 'Open';
-        const teamLabel = c.team_mode === 'solo_only' ? 'Solo Only' : c.team_mode === 'team_only' ? 'Team Only' : 'Solo or Team';
+        const creator = creatorMap[c.created_by];
+        const isVerified = creator?.verification_status === 'verified';
+        const creatorLabel = creator?.company_name || creator?.display_name || 'Company Poster';
+        const teamLabel = c.team_mode === 'solo_only'
+          ? 'Solo Only'
+          : c.team_mode === 'team_only'
+            ? `Team (Max ${c.max_squad_size || 4})`
+            : `Solo or Team (Max ${c.max_squad_size || 4})`;
+
+        const isOwner = currentUser && c.created_by === currentUser.id;
+
         return `
           <article class="listing-card">
             <div>
@@ -738,14 +934,19 @@
                 <span class="tag">${escapeHtml(c.category)}</span>
                 <span class="tag">${escapeHtml(teamLabel)}</span>
                 <span class="tag tag-prize">Prize: ${escapeHtml(c.prize_description)}</span>
+                <span class="tag tag-timer">${escapeHtml(formatCountdown(c.deadline_at))}</span>
+                <span class="tag ${isVerified ? 'tag-verified' : ''}">${escapeHtml(creatorLabel)}${isVerified ? ' • Verified' : ''}</span>
               </div>
               <h3 class="listing-title">${escapeHtml(c.title)}</h3>
               <p class="listing-desc">${escapeHtml(c.abstracted_problem)}</p>
               ${c.ip_framing_note ? `<div class="framing-note"><strong>IP Framing:</strong> ${escapeHtml(c.ip_framing_note)}</div>` : ''}
             </div>
             <div class="card-footer">
-              <span>Deadline: <strong>${escapeHtml(deadlineText)}</strong> • NDA: ${escapeHtml(c.nda_jurisdiction || 'Standard')}</span>
-              <button class="btn-primary" onclick="openSubmitModal('${c.id}')">Submit Solution</button>
+              <span>Status: <strong>${escapeHtml(c.status)}</strong> • NDA: ${escapeHtml(c.nda_jurisdiction || 'Standard')}</span>
+              <div class="card-actions">
+                ${c.status === 'open' ? `<button class="btn-primary btn-sm" onclick="openSubmitModal('${c.id}')">Submit Solution</button>` : ''}
+                ${(isOwner || c.status === 'awarded') ? `<button class="btn-secondary btn-sm" onclick="openReviewModal('${c.id}')">${isOwner ? 'Review & Award' : 'Voucher Info'}</button>` : ''}
+              </div>
             </div>
           </article>
         `;
@@ -763,10 +964,16 @@
         return;
       }
 
+      const { data: profilesData } = await supabaseClient
+        .from('profiles')
+        .select('id, display_name, company_name, verification_status');
+
+      creatorMap = {};
+      (profilesData || []).forEach(p => { creatorMap[p.id] = p; });
+
       const { data, error } = await supabaseClient
         .from('challenges')
         .select('*')
-        .eq('status', 'open')
         .order('created_at', { ascending: false });
 
       if (error) {
@@ -778,14 +985,16 @@
       renderChallenges();
     }
 
-    // Event wiring
+    // Event listeners
     document.getElementById('heroPostBtn').addEventListener('click', openPostModal);
     document.getElementById('closeAuthBtn').addEventListener('click', () => document.getElementById('authModal').classList.remove('open'));
+    document.getElementById('closeAccountBtn').addEventListener('click', () => document.getElementById('accountModal').classList.remove('open'));
     document.getElementById('closePostBtn').addEventListener('click', () => document.getElementById('postModal').classList.remove('open'));
     document.getElementById('closeSubmitBtn').addEventListener('click', () => document.getElementById('submitModal').classList.remove('open'));
-
+    document.getElementById('closeReviewBtn').addEventListener('click', () => document.getElementById('reviewModal').classList.remove('open'));
     document.getElementById('toggleSignupBtn').addEventListener('click', () => openAuthModal(!isSignupMode));
 
+    statusFilter.addEventListener('change', renderChallenges);
     categoryFilter.addEventListener('change', renderChallenges);
     teamFilter.addEventListener('change', renderChallenges);
 
@@ -802,13 +1011,11 @@
         const { error } = await supabaseClient.auth.signUp({
           email,
           password,
-          options: {
-            data: { display_name: displayName, role, company_name: companyName }
-          }
+          options: { data: { display_name: displayName, role, company_name: companyName } }
         });
 
         if (error) return showStatus(error.message, true);
-        showStatus('Account created! Check your inbox if email confirmation is enabled, then sign in.');
+        showStatus('Account created! Check your email if confirmation is enabled, then sign in.');
       } else {
         const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
         if (error) return showStatus(error.message, true);
@@ -818,6 +1025,48 @@
       document.getElementById('authModal').classList.remove('open');
       await refreshAuthUI();
       await loadChallenges();
+    });
+
+    document.getElementById('kybForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!currentUser) return openAuthModal(false);
+
+      const updates = {
+        company_name: document.getElementById('kybCompanyName').value.trim() || null,
+        company_website: document.getElementById('kybWebsite').value.trim() || null,
+        business_reg_id: document.getElementById('kybRegId').value.trim() || null,
+        kyb_notes: document.getElementById('kybNotes').value.trim() || null,
+        verification_status: 'pending_review',
+        kyb_submitted_at: new Date().toISOString()
+      };
+
+      const { error } = await supabaseClient
+        .from('profiles')
+        .update(updates)
+        .eq('id', currentUser.id);
+
+      if (error) return showStatus(`Could not save KYB info: ${error.message}`, true);
+      showStatus('KYB verification details submitted for review.');
+      await refreshAuthUI();
+      await loadChallenges();
+    });
+
+    document.getElementById('vaultForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!currentUser) return openAuthModal(false);
+
+      const { error } = await supabaseClient
+        .from('credential_vault')
+        .insert({
+          user_id: currentUser.id,
+          vault_label: document.getElementById('vaultLabel').value.trim(),
+          secret_reference: document.getElementById('vaultSecret').value.trim()
+        });
+
+      if (error) return showStatus(`Vault save failed: ${error.message}`, true);
+      document.getElementById('vaultForm').reset();
+      showStatus('Saved entry to your isolated private vault.');
+      await loadVaultItems();
     });
 
     document.getElementById('postForm').addEventListener('submit', async (e) => {
@@ -835,6 +1084,8 @@
         ip_framing_note: document.getElementById('ipFramingNote').value.trim() || null,
         prize_description: document.getElementById('prizeDescription').value.trim(),
         team_mode: document.getElementById('teamMode').value,
+        max_squad_size: parseInt(document.getElementById('maxSquadSize').value, 10) || 4,
+        ai_framing_used: document.getElementById('aiFramingUsed').checked,
         nda_jurisdiction: document.getElementById('ndaJurisdiction').value.trim() || 'Illinois, USA',
         status: 'open',
         deadline_at: deadlineIso
@@ -856,6 +1107,7 @@
       const payload = {
         challenge_id: document.getElementById('targetChallengeId').value,
         solver_id: currentUser.id,
+        squad_name: document.getElementById('squadName').value.trim() || 'Solo Entry',
         solution_summary: document.getElementById('solutionSummary').value.trim(),
         attachment_url: document.getElementById('attachmentUrl').value.trim() || null,
         nda_accepted: document.getElementById('ndaAccepted').checked
@@ -869,7 +1121,11 @@
       showStatus('Solution submitted securely with NDA acceptance recorded!');
     });
 
-    // Boot
+    // Update countdown badges every minute
+    setInterval(() => {
+      if (allChallenges.length) renderChallenges();
+    }, 60000);
+
     (async function init() {
       await refreshAuthUI();
       await loadChallenges();
